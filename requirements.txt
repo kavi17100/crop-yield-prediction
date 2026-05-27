@@ -1,0 +1,7 @@
+streamlit
+lightgbm
+scikit-learn
+shap
+numpy
+pandas
+matplotlib
